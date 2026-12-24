@@ -32,6 +32,9 @@
   footer { text-align: center; color: var(--muted); font-size: 15px; padding: 0 0 40px; }
   .brand { color: #fff; }
   footer a { color: var(--muted); }
+  .stores { display: flex; flex-wrap: wrap; gap: 14px; }
+  .stores a { flex: 1 1 240px; display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 10px 20px; border-radius: 16px; background: var(--green); color: #fff; font-size: 20px; font-weight: 700; text-decoration: none; }
+  .stores a:hover { background: #08402A; color: #fff; }
 </style>
 </head>
 <body>
@@ -58,7 +61,11 @@
   <section id="over">
     <h2>Al uw klantenkaarten op één plek</h2>
     <p>Pasko is een eenvoudige app voor klantenkaarten, gemaakt om makkelijk te zijn: extra grote letters, duidelijke Nederlandse uitleg, geen account en geen codes per sms. De app werkt ook zonder internet, en uw kaarten blijven alleen op uw eigen telefoon.</p>
-    <p><a href="https://apps.apple.com/nl/app/pasko/id6841132395"><strong>Download Pasko in de App Store</strong></a> (iPhone). Android volgt binnenkort.</p>
+    <p>Pasko is gratis. Kies uw telefoon:</p>
+    <p class="stores">
+      <a href="https://apps.apple.com/nl/app/pasko/id6841132395">Download voor iPhone</a>
+      <a href="https://play.google.com/store/apps/details?id=nl.tim.pasko">Download voor Android</a>
+    </p>
   </section>
 
   <section id="hulp">
